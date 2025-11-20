@@ -7,7 +7,7 @@ import { url } from "@/lib/metadata";
 
 type Animal = "cat" | "dog" | "fox" | "hamster" | "horse";
 
-const questions = [
+const questions: { question: string; options: { text: string; value: Animal }[] }[] = [
   {
     question: "What’s your favorite activity?",
     options: [
